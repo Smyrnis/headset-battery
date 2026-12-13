@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="dotScale" type="Int"><default>100</default></entry>
+    <entry name="dotSpacing" type="Int"><default>1</default></entry>
+    <entry name="squareDots" type="Bool"><default>false</default></entry>
+    <entry name="offOpacity" type="Int"><default>25</default></entry>
+    <entry name="customColors" type="Bool"><default>false</default></entry>
+    <entry name="normalColor" type="Color"><default>#fcfcfc</default></entry>
+    <entry name="chargingColor" type="Color"><default>#2ecc71</default></entry>
+    <entry name="lowColor" type="Color"><default>#f6a01a</default></entry>
+    <entry name="criticalColor" type="Color"><default>#ed4654</default></entry>
+    <entry name="offColor" type="Color"><default>#fcfcfc</default></entry>
+    <entry name="lowLevel" type="Int"><default>30</default></entry>
+    <entry name="criticalLevel" type="Int"><default>15</default></entry>
+    <entry name="interval" type="Int"><default>10</default></entry>
+  </group>
+</kcfg>
